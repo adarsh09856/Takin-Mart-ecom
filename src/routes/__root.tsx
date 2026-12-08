@@ -34,6 +34,18 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error("[TakinMart Error]", error);
   const router = useRouter();
+  const message = error instanceof Error ? error.message : String(error ?? "");
+  const isChunkError =
+    /dynamically imported module|Importing a module script|Loading chunk|Failed to load|ENOENT/i.test(message);
+
+  useEffect(() => {
+    if (!isChunkError || typeof window === "undefined") return;
+    const key = "tm_chunk_reload";
+    if (!sessionStorage.getItem(key)) {
+      sessionStorage.setItem(key, "1");
+      window.location.reload();
+    }
+  }, [isChunkError]);
 
   return (
     <div className="flex min-h-[60vh] items-center justify-center px-4">
@@ -41,7 +53,20 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
         <h1 className="font-display text-2xl">Something went wrong</h1>
         <p className="mt-2 text-sm text-muted-foreground">Please try again or head back home.</p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
-          <button onClick={() => { router.invalidate(); reset(); }} className="btn-hero">Try again</button>
+          <button
+            onClick={() => {
+              if (isChunkError && typeof window !== "undefined") {
+                sessionStorage.removeItem("tm_chunk_reload");
+                window.location.reload();
+                return;
+              }
+              router.invalidate();
+              reset();
+            }}
+            className="btn-hero"
+          >
+            Try again
+          </button>
           <a href="/" className="btn-ghost-hero">Go home</a>
         </div>
       </div>
