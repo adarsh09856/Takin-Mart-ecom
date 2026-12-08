@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { X, Copy, Check, MessageCircle, Sparkles, Mail, ShieldCheck, ShoppingBag, Globe } from "lucide-react";
 import promoBanner from "@/assets/promo-banner.png";
 import { toast } from "sonner";
+import { SafeEmail } from "@/components/SafeEmail";
 
 const STORAGE_KEY = "takinmart_promo_popup_dismissed_v2";
 const PROMO_CODE = "WSUKSU26";
@@ -244,14 +245,13 @@ export function PromoPopupModal({ isOpen: controlledIsOpen, onClose }: PromoPopu
               </div>
               <div className="flex flex-wrap gap-2 text-xs">
                 {["info", "office", "gm", "ceo", "bdm", "support"].map((prefix) => (
-                  <a
+                  <SafeEmail
                     key={prefix}
-                    href={`mailto:${prefix}@takinmart.bt`}
+                    email={`${prefix}@takinmart.bt`}
                     className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-muted/60 hover:bg-primary hover:text-primary-foreground transition-colors font-mono text-[11px]"
                   >
                     <Mail className="w-3 h-3 opacity-70" />
-                    {prefix}@takinmart.bt
-                  </a>
+                  </SafeEmail>
                 ))}
               </div>
             </div>

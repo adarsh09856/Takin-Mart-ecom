@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Mail, Phone, MapPin } from "lucide-react";
+import { SafeEmail } from "@/components/SafeEmail";
 import { toast } from "sonner";
 import { z } from "zod";
 import { useServerFn } from "@tanstack/react-start";
@@ -99,9 +100,7 @@ function ContactPage() {
               ].map(({ label, email }) => (
                 <div key={email} className="rounded-xl border border-border/70 p-2.5 sm:p-3 bg-secondary/20">
                   <div className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wide truncate">{label}</div>
-                  <a href={`mailto:${email}`} className="text-xs font-bold text-primary hover:underline mt-0.5 block truncate">
-                    {email}
-                  </a>
+                  <SafeEmail email={email} className="text-xs font-bold text-primary hover:underline mt-0.5 block truncate" />
                 </div>
               ))}
             </div>

@@ -21,6 +21,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useLocalCart, addLocalCartItem } from "@/lib/local-cart";
 import { CountrySelector } from "@/components/CountrySelector";
 import { CartDrawer } from "@/components/CartDrawer";
+import { SafeEmail } from "@/components/SafeEmail";
 import logo from "@/assets/logo.png";
 import { toast } from "sonner";
 import { FALLBACK_CATEGORIES, FALLBACK_PRODUCTS } from "@/lib/products.functions";
@@ -43,7 +44,7 @@ const ANNOUNCEMENTS = [
   },
   {
     type: "care",
-    text: "Care: +975-1797-0050 (WhatsApp +91-8514889385)",
+    text: "Care: Bhutan +975-1797-0050 · India +91-9874717676 · WhatsApp +91-8514889385",
     action: "whatsapp",
     url: "https://wa.me/918514889385",
   },
@@ -998,20 +999,20 @@ export function Footer() {
               </Link>
             </li>
             <li className="pt-2">
-              <a
-                href="mailto:support@takinmart.bt"
+              <SafeEmail
+                email="support@takinmart.bt"
                 className="text-xs hover:underline flex items-center gap-1 text-[#C98A1B]"
               >
-                ✉ support@takinmart.bt
-              </a>
+                <span>✉</span>
+              </SafeEmail>
             </li>
             <li>
-              <a
-                href="mailto:info@takinmart.bt"
+              <SafeEmail
+                email="info@takinmart.bt"
                 className="text-xs hover:underline flex items-center gap-1 text-[#C98A1B]"
               >
-                ✉ info@takinmart.bt
-              </a>
+                <span>✉</span>
+              </SafeEmail>
             </li>
           </ul>
         </div>
@@ -1024,27 +1025,19 @@ export function Footer() {
           <ul className="space-y-1.5 text-xs text-[#FAF6EE]/75">
             <li>
               Wholesale:{" "}
-              <a href="mailto:bdm@takinmart.bt" className="text-[#C98A1B] hover:underline">
-                bdm@takinmart.bt
-              </a>
+              <SafeEmail email="bdm@takinmart.bt" className="text-[#C98A1B] hover:underline" />
             </li>
             <li>
               Dispatch:{" "}
-              <a href="mailto:office@takinmart.bt" className="text-[#C98A1B] hover:underline">
-                office@takinmart.bt
-              </a>
+              <SafeEmail email="office@takinmart.bt" className="text-[#C98A1B] hover:underline" />
             </li>
             <li>
               GM:{" "}
-              <a href="mailto:gm@takinmart.bt" className="text-[#C98A1B] hover:underline">
-                gm@takinmart.bt
-              </a>
+              <SafeEmail email="gm@takinmart.bt" className="text-[#C98A1B] hover:underline" />
             </li>
             <li>
               CEO:{" "}
-              <a href="mailto:ceo@takinmart.bt" className="text-[#C98A1B] hover:underline">
-                ceo@takinmart.bt
-              </a>
+              <SafeEmail email="ceo@takinmart.bt" className="text-[#C98A1B] hover:underline" />
             </li>
           </ul>
           <div className="mt-4 pt-3 border-t border-[#FAF6EE]/15 text-xs text-[#FAF6EE]/85 space-y-1">
