@@ -829,7 +829,7 @@ export function Header() {
                   <span>WhatsApp Care: +91-8514889385</span>
                 </a>
                 <div className="text-center text-[10px] text-[#736357]">
-                  Bhutan HQ: +975-1797-0050 · Shipping to 20 Dzongkhags
+                  Bhutan HQ: +975-1797-0050 · India Desk: +91-9874717676
                 </div>
               </div>
             </div>
@@ -1058,6 +1058,12 @@ export function Footer() {
               HQ Desk:{" "}
               <a href="tel:+97517970050" className="font-semibold text-[#FAF6EE] hover:underline">
                 +975-1797-0050
+              </a>
+            </p>
+            <p>
+              India Desk:{" "}
+              <a href="tel:+919874717676" className="font-semibold text-[#FAF6EE] hover:underline">
+                +91-9874717676
               </a>
             </p>
             <p>

@@ -67,6 +67,9 @@ function ContactPage() {
                 Bhutan HQ Operations: <a href="tel:+97517970050" className="font-semibold text-foreground hover:underline">+975-1797-0050</a>
               </p>
               <p className="text-muted-foreground text-xs sm:text-sm mt-0.5">
+                India Desk: <a href="tel:+919874717676" className="font-semibold text-foreground hover:underline">+91-9874717676</a>
+              </p>
+              <p className="text-muted-foreground text-xs sm:text-sm mt-0.5">
                 United Kingdom Desk: <a href="tel:+447586203728" className="font-semibold text-foreground hover:underline">+44-7586203728</a>
               </p>
               <p className="text-muted-foreground text-xs sm:text-sm mt-0.5">

@@ -172,7 +172,7 @@ export function PromoPopupModal({ isOpen: controlledIsOpen, onClose }: PromoPopu
               <div className="text-xs uppercase tracking-wider font-semibold text-muted-foreground mb-3 text-center sm:text-left">
                 Direct Global Order & Logistics Desks
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
                 {/* Bhutan HQ */}
                 <a
                   href="tel:+97517970050"
@@ -181,7 +181,7 @@ export function PromoPopupModal({ isOpen: controlledIsOpen, onClose }: PromoPopu
                   <span className="text-base">🇧🇹</span>
                   <div className="min-w-0">
                     <div className="font-semibold truncate">Bhutan HQ</div>
-                    <div className="text-muted-foreground font-mono">+975-1797-0050</div>
+                    <div className="text-muted-foreground font-mono text-[11px]">+975-1797-0050</div>
                   </div>
                 </a>
 
@@ -195,7 +195,19 @@ export function PromoPopupModal({ isOpen: controlledIsOpen, onClose }: PromoPopu
                   <MessageCircle className="w-4 h-4 text-emerald-600 shrink-0" />
                   <div className="min-w-0">
                     <div className="font-semibold text-emerald-700 dark:text-emerald-400 truncate">WhatsApp 24/7</div>
-                    <div className="text-muted-foreground font-mono">+91-8514889385</div>
+                    <div className="text-muted-foreground font-mono text-[11px]">+91-8514889385</div>
+                  </div>
+                </a>
+
+                {/* India Desk */}
+                <a
+                  href="tel:+919874717676"
+                  className="flex items-center gap-2.5 p-2.5 rounded-lg border border-border/80 bg-background hover:border-primary/50 hover:bg-muted transition-colors"
+                >
+                  <span className="text-base">🇮🇳</span>
+                  <div className="min-w-0">
+                    <div className="font-semibold truncate">India Desk</div>
+                    <div className="text-muted-foreground font-mono text-[11px]">+91-9874717676</div>
                   </div>
                 </a>
 
@@ -207,7 +219,7 @@ export function PromoPopupModal({ isOpen: controlledIsOpen, onClose }: PromoPopu
                   <span className="text-base">🇬🇧</span>
                   <div className="min-w-0">
                     <div className="font-semibold truncate">UK - London Desk</div>
-                    <div className="text-muted-foreground font-mono">+44-7586203728</div>
+                    <div className="text-muted-foreground font-mono text-[11px]">+44-7586203728</div>
                   </div>
                 </a>
 
@@ -219,7 +231,7 @@ export function PromoPopupModal({ isOpen: controlledIsOpen, onClose }: PromoPopu
                   <span className="text-base">🇦🇺</span>
                   <div className="min-w-0">
                     <div className="font-semibold truncate">Australia Desk</div>
-                    <div className="text-muted-foreground font-mono">+61-404-343-370</div>
+                    <div className="text-muted-foreground font-mono text-[11px]">+61-404-343-370</div>
                   </div>
                 </a>
               </div>
